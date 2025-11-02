@@ -1,0 +1,14 @@
+# Môi trường ảo của Python
+.venv/
+venv/
+*.env
+
+# Thư mục cache của Python
+__pycache__/
+*.pyc
+
+# Cài đặt của VS Code
+.vscode/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
